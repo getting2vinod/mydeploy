@@ -1,0 +1,15 @@
+
+services:
+  mydeploy:
+    image: python:deploy
+    container_name: deploy.myapps.localhost
+    environment:
+      - IN_DOCKER=true
+      - DEPLOY_KEY=your_secret_key_here
+    volumes:
+      - ./myprojects:/app/myprojects
+      - ./:/app
+    working_dir: /app
+    ports:
+      - 80:3000
+    restart: unless-stopped

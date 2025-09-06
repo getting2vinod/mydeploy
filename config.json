@@ -1,0 +1,9 @@
+{
+    "git":{
+        "token":"",
+        "repo":"https://github.com/getting2vinod/myschool.git",
+        "branch":"main"
+        
+    },
+    "deploykey":"1234"
+}
